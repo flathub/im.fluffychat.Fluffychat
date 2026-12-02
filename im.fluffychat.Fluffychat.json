@@ -73,7 +73,16 @@
                 "-Dlibmpv=true",
                 "-Dcplayer=false",
                 "-Dpdf-build=disabled",
-                "-Dlua=disabled"
+                "-Dlua=disabled",
+                "-Dgl=disabled",
+                "-Degl=disabled",
+                "-Dvulkan=disabled",
+                "-Dvaapi=disabled",
+                "-Dvdpau=disabled",
+                "-Ddrm=disabled",
+                "-Dgbm=disabled",
+                "-Dwayland=disabled",
+                "-Dx11=disabled"
             ],
             "sources": [
                 {
