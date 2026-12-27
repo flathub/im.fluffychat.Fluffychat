@@ -42,16 +42,36 @@
 
   <screenshots>
     <screenshot type="default">
-      <image>https://github.com/krille-chan/fluffychat-website/blob/main/public/img/screenshot_desktop.png?raw=true</image>
-      <caption>Default screenshot for desktop</caption>
+      <image type="source" width="1050" height="750">https://raw.githubusercontent.com/krille-chan/fluffychat/main/test/metadata/en/images/flathubScreenshots/01_light_chat_page.png</image>
+      <caption>Chat with friends, family and communities</caption>
     </screenshot>
     <screenshot>
-      <image>https://github.com/krille-chan/fluffychat-website/blob/main/public/img/screenshot_mobile.png?raw=true</image>
-      <caption>The cutest messenger in Matrix</caption>
+      <image type="source" width="1050" height="750">https://raw.githubusercontent.com/krille-chan/fluffychat/main/test/metadata/en/images/flathubScreenshots/02_light_chat_list_page.png</image>
+      <caption>All your conversations at a glance</caption>
     </screenshot>
     <screenshot>
-      <image>https://github.com/krille-chan/fluffychat-website/blob/main/public/img/screenshot_mobile_2.png?raw=true</image>
-      <caption>Secure, encrypted, decentralized</caption>
+      <image type="source" width="1050" height="750">https://raw.githubusercontent.com/krille-chan/fluffychat/main/test/metadata/en/images/flathubScreenshots/03_light_space_page.png</image>
+      <caption>Organize chats in spaces</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="1050" height="750">https://raw.githubusercontent.com/krille-chan/fluffychat/main/test/metadata/en/images/flathubScreenshots/04_light_call_page.png</image>
+      <caption>Encrypted voice and video calls</caption>
+    </screenshot>
+    <screenshot environment="gnome:dark">
+      <image type="source" width="1050" height="750">https://raw.githubusercontent.com/krille-chan/fluffychat/main/test/metadata/en/images/flathubScreenshots/05_dark_chat_page.png</image>
+      <caption>Chat with friends, family and communities in dark mode</caption>
+    </screenshot>
+    <screenshot environment="gnome:dark">
+      <image type="source" width="1050" height="750">https://raw.githubusercontent.com/krille-chan/fluffychat/main/test/metadata/en/images/flathubScreenshots/06_dark_chat_list_page.png</image>
+      <caption>All your conversations at a glance in dark mode</caption>
+    </screenshot>
+    <screenshot environment="gnome:dark">
+      <image type="source" width="1050" height="750">https://raw.githubusercontent.com/krille-chan/fluffychat/main/test/metadata/en/images/flathubScreenshots/07_dark_space_page.png</image>
+      <caption>Organize chats in spaces in dark mode</caption>
+    </screenshot>
+    <screenshot environment="gnome:dark">
+      <image type="source" width="1050" height="750">https://raw.githubusercontent.com/krille-chan/fluffychat/main/test/metadata/en/images/flathubScreenshots/08_dark_call_page.png</image>
+      <caption>Encrypted voice and video calls in dark mode</caption>
     </screenshot>
   </screenshots>
   <launchable type="desktop-id">im.fluffychat.Fluffychat.desktop</launchable>
