@@ -108,9 +108,10 @@
                     "type": "archive",
                     "only-arches": [
                         "x86_64"
-                    ],"url": "https://github.com/krille-chan/fluffychat/releases/download/rc2.12.2/fluffychat-linux-x64.tar.gz",
+                    ],
+                    "url": "https://github.com/krille-chan/fluffychat/releases/download/v2.12.0/fluffychat-linux-x64.tar.gz",
                     "dest": "fluffychat",
-                    "sha256": "92c77a38b94d74ebd3bac611fd13a01d4439903c55cc30278d30433874407c9f",
+                    "sha256": "5e9ffe4b177eba44a4fa78448d27d46d00373ddcfe2fb0e036d1e1039f906783",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/krille-chan/fluffychat/releases/latest",
@@ -123,9 +124,9 @@
                     "only-arches": [
                         "aarch64"
                     ],
-                    "url": "https://github.com/krille-chan/fluffychat/releases/download/rc2.12.2/fluffychat-linux-arm64.tar.gz",
+                    "url": "https://github.com/krille-chan/fluffychat/releases/download/v2.12.0/fluffychat-linux-arm64.tar.gz",
                     "dest": "fluffychat",
-                    "sha256": "d10ce3c8b2c469bb0e2abcaa40715eab3834e817dfd0950973b3897b2d9179b4",
+                    "sha256": "d4bdf63f7a104b62920fb525b30bbc0bfba9655ed4df67216a9cfe4e8a8b019a",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/krille-chan/fluffychat/releases/latest",
